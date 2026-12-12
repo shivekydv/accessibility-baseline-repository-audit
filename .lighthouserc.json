@@ -1,0 +1,13 @@
+{
+  "ci": {
+    "collect": {
+      "url": ["https://www.indiapost.gov.in/"],
+      "numberOfRuns": 1
+    },
+    "assert": {
+      "assertions": {
+        "categories:accessibility": ["warn", {"minScore": 0.9}]
+      }
+    }
+  }
+}
