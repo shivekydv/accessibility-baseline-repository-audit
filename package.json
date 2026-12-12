@@ -1,0 +1,12 @@
+{
+  "name": "accessibility-baseline-repository-audit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npm run test --workspace=client"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ]
+}
